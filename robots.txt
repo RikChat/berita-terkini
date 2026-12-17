@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://berita-terkini-rik.vercel.app/sitemap.xml
