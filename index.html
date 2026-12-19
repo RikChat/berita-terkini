@@ -9,7 +9,7 @@
 <meta name="author" content="Thoriq Ichsani">
 <meta name="google-site-verification" content="tyX5u1ty7sSVcZBqOm7QrWv7GXOEWyBcaRxFI5xLkbQ">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#12071f">
+<meta name="theme-color" content="#6d28ff">
 <link rel="canonical" href="https://berita-terkini-rik.vercel.app/">
 <link rel="icon" href="assets/thoriq-ichsani.jpg">
 <meta property="og:type" content="profile">
@@ -29,131 +29,217 @@
 ]}
 </script>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#f5f1ff;background:#0d0518;overflow-x:hidden}
-.aurora{position:fixed;inset:0;z-index:-1;background:radial-gradient(60% 45% at 15% 0%,rgba(168,85,247,.5),transparent 65%),radial-gradient(55% 40% at 90% 12%,rgba(217,70,239,.38),transparent 65%),radial-gradient(60% 50% at 50% 100%,rgba(59,130,246,.35),transparent 65%),linear-gradient(180deg,#160826,#0d0518 55%,#0a0414)}
-.aurora:after{content:"";position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff9,transparent),radial-gradient(1px 1px at 78% 16%,#fff8,transparent),radial-gradient(1.5px 1.5px at 88% 44%,#fff7,transparent),radial-gradient(1px 1px at 28% 62%,#fff6,transparent),radial-gradient(1.5px 1.5px at 64% 78%,#fff7,transparent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 64px}
-nav{position:sticky;top:12px;z-index:10;display:flex;align-items:center;gap:12px;margin:14px 0 8px;padding:12px 16px;border:1px solid #ffffff24;border-radius:999px;background:#1b0b30cc;backdrop-filter:blur(14px)}
-nav img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 22%}
-nav b{white-space:nowrap;font-size:16px}nav .sp{flex:1}
-nav a{color:#e9e2ff;text-decoration:none;font-size:14px;font-weight:600;padding:8px 10px;border-radius:999px}
-nav a:hover{background:#ffffff1a}.navcta{background:linear-gradient(90deg,#a855f7,#d946ef);color:#fff!important;white-space:nowrap}
-.hero{text-align:center;padding:44px 0 26px}
-.badge{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border:1px solid #ffffff2b;border-radius:999px;background:#ffffff12;font-size:13px;font-weight:700;letter-spacing:.08em}
-.badge i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 12px #4ade80}
-.photo{width:170px;height:170px;margin:30px auto 8px;border-radius:50%;padding:5px;background:linear-gradient(135deg,#a855f7,#ec4899,#3b82f6);box-shadow:0 24px 70px #a855f766}
-.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 18%;display:block}
-h1{margin:18px 0 6px;font-size:clamp(30px,9.2vw,72px);line-height:1.05;white-space:nowrap;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#e9d5ff 40%,#f0abfc 70%,#93c5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
-.role{font-size:clamp(17px,4.6vw,24px);font-weight:800;color:#e9d5ff;margin:6px 0}
-.role span{background:linear-gradient(90deg,#c084fc,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{max-width:680px;margin:14px auto 0;color:#cdc2e8;line-height:1.75;font-size:16px}
-.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:800;text-decoration:none;font-size:16px}
-.primary{color:#fff;background:linear-gradient(90deg,#7c3aed,#d946ef);box-shadow:0 14px 36px #a855f766}
-.ghost{color:#f5f1ff;border:1px solid #ffffff38;background:#ffffff10}
-.pills{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-.pills span{padding:8px 14px;border-radius:999px;background:#ffffff10;border:1px solid #ffffff1f;font-size:13px;font-weight:700;color:#e9e2ff}
-section{margin-top:54px}
-.kicker{color:#f0abfc;font-weight:900;letter-spacing:.16em;font-size:12px;text-transform:uppercase}
-h2{font-size:clamp(26px,6vw,40px);margin:8px 0 14px;letter-spacing:-.01em}
-.card{border:1px solid #ffffff20;border-radius:26px;background:linear-gradient(160deg,#ffffff14,#ffffff07);backdrop-filter:blur(10px);padding:26px;box-shadow:0 20px 50px #0006}
-.card p{color:#d8cff2;line-height:1.8;margin:0 0 14px}.card p:last-child{margin:0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-.skill{padding:22px}.skill .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:14px}
-.skill h3{margin:0 0 8px;font-size:18px}.skill p{color:#cdc2e8;line-height:1.65;font-size:14.5px;margin:0}
-.proj{display:flex;flex-direction:column;gap:10px;padding:24px}
-.proj .tag{align-self:flex-start;padding:5px 11px;border-radius:999px;background:#a855f733;color:#e9d5ff;font-size:11.5px;font-weight:900;letter-spacing:.08em}
-.proj h3{margin:0;font-size:21px}.proj p{color:#cdc2e8;line-height:1.65;font-size:14.5px;margin:0;flex:1}
-.proj .links{display:flex;gap:10px;flex-wrap:wrap}
-.proj a{color:#fff;font-weight:800;text-decoration:none;padding:11px 18px;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#d946ef);font-size:14px}
-.proj a.alt{background:#ffffff14;border:1px solid #ffffff30}
-.featured{grid-column:1/-1;background:linear-gradient(135deg,#7c3aed33,#d946ef22),linear-gradient(160deg,#ffffff14,#ffffff07)}
-footer{margin-top:64px;text-align:center;color:#a99cc9;font-size:14px;line-height:1.8}
-footer b{color:#f5f1ff}
-@media(max-width:560px){nav a:not(.navcta){display:none}nav{padding:10px 12px}nav b{font-size:15px}.badge{font-size:11px;letter-spacing:.05em;padding:8px 12px;white-space:nowrap}.card{padding:22px}.photo{width:148px;height:148px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--violet:#6d28ff;--violet2:#7c3aed;--ink:#211a4d;--muted:#6f6a8a;--soft:#f1edff;--line:#e9e4fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+a{text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:20;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{max-width:1180px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:900;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
+.logo .mark{width:42px;height:42px;border-radius:13px;background:var(--violet);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 10px 24px #6d28ff40}
+.menu{display:flex;gap:6px;margin:0 auto}
+.menu a{color:var(--ink);font-size:15px;font-weight:600;padding:9px 15px;border-radius:999px}
+.menu a:hover,.menu a.on{background:var(--soft);color:var(--violet)}
+.btn{display:inline-block;padding:15px 30px;border-radius:14px;font-weight:800;font-size:16px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-violet{background:var(--violet);color:#fff;box-shadow:0 14px 30px #6d28ff45}
+.btn-white{background:#fff;color:var(--violet);border:1.5px solid var(--line);box-shadow:0 10px 26px #211a4d12}
+.navcta{padding:13px 28px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 84px}
+.rule{width:56px;height:5px;border-radius:99px;background:var(--violet);margin-bottom:26px}
+h1{margin:0;font-size:clamp(38px,5.4vw,64px);line-height:1.14;letter-spacing:-.025em;font-weight:900}
+h1 .name{white-space:nowrap}
+h1 .hl{color:var(--violet)}
+.hero p{color:var(--muted);font-size:17.5px;line-height:1.75;margin:24px 0 0;max-width:520px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero .proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.hero .proof span{background:var(--soft);color:var(--violet);font-size:13px;font-weight:800;padding:8px 15px;border-radius:999px}
+.portrait{display:grid;place-items:center}
+.ring{width:min(430px,86vw);aspect-ratio:1;border-radius:50%;border:30px solid var(--violet);outline:2px solid var(--line);outline-offset:16px;overflow:hidden;box-shadow:0 34px 80px #6d28ff38;background:var(--soft)}
+.ring img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
+section{padding:70px 0 10px}
+.sec-head{max-width:640px;margin-bottom:38px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .rule{margin-left:auto;margin-right:auto}
+h2{margin:0;font-size:clamp(32px,4.4vw,46px);letter-spacing:-.025em;font-weight:900}
+h2 .hl{color:var(--violet)}
+.sec-head p{color:var(--muted);font-size:16.5px;line-height:1.75;margin:16px 0 0}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.skill{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px 26px;text-align:center;box-shadow:0 18px 44px #211a4d0d;transition:transform .15s,box-shadow .15s}
+.skill:hover{transform:translateY(-5px);box-shadow:0 26px 54px #6d28ff22}
+.skill .ic{width:92px;height:92px;margin:0 auto 22px;border-radius:28px;background:var(--soft);display:grid;place-items:center}
+.skill h3{margin:0 0 10px;font-size:20px;letter-spacing:-.01em}
+.skill p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 18px 44px #211a4d0d;transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
+.proj:hover{transform:translateY(-5px);box-shadow:0 28px 58px #6d28ff24}
+.proj .visual{height:190px;background:linear-gradient(140deg,#ede9ff,#ddd2ff);display:grid;place-items:center;position:relative;overflow:hidden}
+.proj .visual:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#ffffff55;right:-90px;top:-120px}
+.proj .visual .big{width:104px;height:104px;border-radius:30px;background:var(--violet);display:grid;place-items:center;box-shadow:0 22px 44px #6d28ff55;position:relative;z-index:1}
+.proj.featured{grid-column:1/-1}
+.proj.featured .visual{height:220px;background:linear-gradient(130deg,var(--violet),#9333ea 60%,#c026d3)}
+.proj .body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:11px;flex:1}
+.tag{align-self:flex-start;background:var(--soft);color:var(--violet);font-size:12px;font-weight:900;letter-spacing:.07em;padding:6px 13px;border-radius:999px;text-transform:uppercase}
+.proj h3{margin:0;font-size:24px;letter-spacing:-.015em}
+.proj p{color:var(--muted);font-size:15px;line-height:1.72;margin:0;flex:1}
+.proj .links{display:flex;gap:11px;flex-wrap:wrap;margin-top:6px}
+.proj .links .btn{padding:12px 24px;font-size:15px;border-radius:12px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.about .txt p{color:var(--muted);font-size:16.5px;line-height:1.82;margin:0 0 18px}
+.about .txt b{color:var(--ink)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat{background:var(--soft);border-radius:24px;padding:26px}
+.stat b{display:block;font-size:30px;color:var(--violet);letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:14px;font-weight:600;line-height:1.55;display:block;margin-top:5px}
+.contact{margin:80px 0 0;background:linear-gradient(130deg,var(--violet),#9333ea 60%,#c026d3);border-radius:34px;padding:56px 40px;text-align:center;color:#fff;box-shadow:0 30px 70px #6d28ff45}
+.contact h2{color:#fff}
+.contact p{color:#e9e2ff;font-size:16.5px;line-height:1.75;max-width:560px;margin:16px auto 30px}
+.contact .btn-white{color:var(--violet)}
+footer{padding:44px 0 50px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.85}
+footer b{color:var(--ink)}
+@media(max-width:900px){
+.menu{display:none}.navin{gap:14px}.logo{font-size:18px}
+.hero{grid-template-columns:1fr;padding:48px 0 60px;gap:46px;text-align:left}
+.portrait{order:2}.ring{border-width:20px;outline-offset:11px}
+.grid4{grid-template-columns:1fr 1fr}
+.grid{grid-template-columns:1fr}
+.about{grid-template-columns:1fr;gap:30px}
+section{padding:52px 0 6px}
+}
+@media(max-width:460px){
+.wrap{padding:0 17px}.navin{padding:13px 17px}
+.logo .mark{width:37px;height:37px;border-radius:11px;font-size:19px}
+.navcta{padding:11px 20px;font-size:15px}
+h1{font-size:37px}.hero p{font-size:16px}
+.hero .cta .btn{flex:1;text-align:center;padding:15px 12px}
+.grid4{grid-template-columns:1fr}
+.skill{padding:28px 22px}
+.stats{grid-template-columns:1fr 1fr;gap:13px}.stat{padding:20px}.stat b{font-size:24px}
+.contact{padding:42px 24px;border-radius:28px}
+.proj .body{padding:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.skill,.proj{transition:none}}
 </style>
 </head>
 <body>
-<div class="aurora"></div>
-<div class="wrap">
-<nav>
-<img src="assets/thoriq-ichsani.jpg" alt="Thoriq Ichsani">
-<b>Thoriq Ichsani</b><span class="sp"></span>
-<a href="#tentang">Tentang</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a>
-<a class="navcta" href="https://chat-app-sigma-pearl.vercel.app/app">Rik Free Chat</a>
-</nav>
-
-<header class="hero">
-<span class="badge"><i></i> PORTOFOLIO &middot; DEVELOPER TEMANGGUNG</span>
-<div class="photo"><img src="assets/thoriq-ichsani.jpg" alt="Foto Thoriq Ichsani, developer dari Temanggung"></div>
-<h1>Thoriq Ichsani</h1>
-<p class="role">Developer dari <span>Temanggung</span>, Jawa Tengah, Indonesia</p>
-<p class="sub">Pembuat aplikasi chatting <b>Rik Free Chat</b> dan berbagai aplikasi web serta Android. Membangun produk digital dari Temanggung untuk pengguna di seluruh Indonesia.</p>
-<div class="cta">
-<a class="btn primary" href="#proyek">Lihat Proyek</a>
-<a class="btn ghost" href="https://chat-app-sigma-pearl.vercel.app/">Website Resmi Rik Free Chat</a>
+<nav><div class="navin">
+<a class="logo" href="#beranda"><span class="mark">T</span>thoriq ichsani.</a>
+<div class="menu">
+<a class="on" href="#beranda">beranda</a><a href="#tentang">tentang</a><a href="#keahlian">keahlian</a><a href="#portofolio">portofolio</a>
 </div>
-<div class="pills"><span>Aplikasi Chat</span><span>Web App</span><span>Android</span><span>Toko Konter</span></div>
+<a class="btn btn-violet navcta" href="#kontak">kontak</a>
+</div></nav>
+
+<div class="wrap">
+<header class="hero" id="beranda">
+<div>
+<div class="rule"></div>
+<h1>saya <span class="name">Thoriq Ichsani</span>,<br><span class="hl">developer</span> dari Temanggung</h1>
+<p>Pembuat aplikasi chatting <b>Rik Free Chat</b> dan berbagai aplikasi web serta Android. Membangun produk digital dari Temanggung, Jawa Tengah, untuk pengguna di seluruh Indonesia.</p>
+<div class="cta">
+<a class="btn btn-violet" href="#portofolio">lihat portofolio</a>
+<a class="btn btn-white" href="#tentang">tentang saya</a>
+</div>
+<div class="proof"><span>Aplikasi Chat</span><span>Web App</span><span>Android</span><span>Toko Konter</span></div>
+</div>
+<div class="portrait"><div class="ring"><img src="assets/thoriq-ichsani.jpg" alt="Foto Thoriq Ichsani, developer dari Temanggung"></div></div>
 </header>
 
+<section id="keahlian">
+<div class="sec-head">
+<div class="rule"></div>
+<h2>keahlian <span class="hl">saya</span></h2>
+<p>Empat bidang yang saya kerjakan setiap hari, dari aplikasi komunikasi sampai alat bantu usaha untuk toko.</p>
+</div>
+<div class="grid4">
+<div class="skill"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6d28ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 12.5h5"/></svg></div><h3>aplikasi chat</h3><p>Chat pribadi dan grup, Story, reaksi pesan, panggilan suara/video, mode anonim, dan notifikasi real-time.</p></div>
+<div class="skill"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6d28ff" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M6.5 6.5h.01M9.5 6.5h.01"/></svg></div><h3>web app</h3><p>Website dan aplikasi web cepat, rapi di layar HP, lengkap dengan SEO agar mudah ditemukan di Google.</p></div>
+<div class="skill"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6d28ff" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3>android</h3><p>Aplikasi Android dengan navigasi modern, antrean pesan offline, dan tampilan yang halus tanpa lag.</p></div>
+<div class="skill"><div class="ic"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#6d28ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M3 9h18M9 21v-6h6v6"/></svg></div><h3>toko konter</h3><p>Mengelola toko HP second: stok, harga pasaran, promosi grup, dan alat bantu jualan untuk usaha sendiri.</p></div>
+</div>
+</section>
+
+<section id="portofolio">
+<div class="sec-head center">
+<div class="rule"></div>
+<h2>portofolio <span class="hl">saya</span></h2>
+<p>Produk yang sudah live dan bisa langsung dicoba, dibangun dari Temanggung untuk Indonesia.</p>
+</div>
+<div class="grid">
+<article class="proj featured">
+<div class="visual"><div class="big"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></svg></div></div>
+<div class="body">
+<span class="tag">proyek utama</span>
+<h3>Rik Free Chat</h3>
+<p>Aplikasi chatting buatan Thoriq Ichsani dari Temanggung: chat pribadi dan grup, Story foto/video, Mode Anonim, Pengguna Sekitar, Channel Publik, sharelock, panggilan suara dan video, stiker bergerak, dan kunci chat PIN. Tersedia sebagai aplikasi web dan Android.</p>
+<div class="links"><a class="btn btn-violet" href="https://chat-app-sigma-pearl.vercel.app/app">buka aplikasi</a><a class="btn btn-white" href="https://chat-app-sigma-pearl.vercel.app/">website resmi</a></div>
+</div>
+</article>
+<article class="proj">
+<div class="visual"><div class="big"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9.5 12l2 2 3.5-4"/></svg></div></div>
+<div class="body">
+<span class="tag">chat anonim</span>
+<h3>Rik Anon</h3>
+<p>Ngobrol dan panggilan anonim tanpa nama. Ruang permanen hanya terbuka setelah kedua pihak saling menyetujui permintaan ID, jadi identitas tetap terjaga.</p>
+<div class="links"><a class="btn btn-violet" href="https://rik-anon-web.vercel.app/">buka Rik Anon</a></div>
+</div>
+</article>
+<article class="proj">
+<div class="visual"><div class="big"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div></div>
+<div class="body">
+<span class="tag">aplikasi bisnis</span>
+<h3>Rik My Bisnis Pro</h3>
+<p>Aplikasi pengelolaan bisnis untuk toko: produk, pelanggan, transaksi, dan laporan, tersimpan aman di server dan bisa dibuka dari mana saja.</p>
+<div class="links"><a class="btn btn-violet" href="https://rik-my-bisnis-pro.vercel.app/">buka aplikasi</a></div>
+</div>
+</article>
+<article class="proj">
+<div class="visual"><div class="big"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M3 9h18M9 21v-6h6v6"/></svg></div></div>
+<div class="body">
+<span class="tag">alat toko</span>
+<h3>Asisten Pribadi Konter</h3>
+<p>Asisten digital untuk toko konter HP: stok, daftar harga, kalkulator nego dan untung, serta pengingat penting untuk pemilik toko.</p>
+<div class="links"><a class="btn btn-violet" href="https://asisten-pribadi-konter.vercel.app/">buka aplikasi</a></div>
+</div>
+</article>
+<article class="proj">
+<div class="visual"><div class="big"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3h-3zM21 14v.01M14 21v.01M18 18h3v3h-3z"/></svg></div></div>
+<div class="body">
+<span class="tag">absensi qr</span>
+<h3>RikTech QR Attendance</h3>
+<p>Sistem absensi karyawan berbasis QR code yang ringan dan mudah dipakai usaha kecil, tanpa perangkat khusus.</p>
+<div class="links"><a class="btn btn-violet" href="https://riktech-qr-attendance.vercel.app/">buka aplikasi</a></div>
+</div>
+</article>
+</div>
+</section>
+
 <section id="tentang">
-<div class="kicker">Tentang Saya</div>
-<h2>Halo, saya Thoriq Ichsani</h2>
-<div class="card">
-<p>Saya developer asal <b>Temanggung, Jawa Tengah, Indonesia</b>. Karya utama saya adalah <b>Rik Free Chat</b>, aplikasi chatting buatan Indonesia dengan Story, Mode Anonim, Pengguna Sekitar, Channel Publik, panggilan suara dan video, serta kunci chat PIN.</p>
+<div class="about">
+<div>
+<div class="rule"></div>
+<h2>tentang <span class="hl">saya</span></h2>
+<div class="txt" style="margin-top:22px">
+<p>Saya <b>Thoriq Ichsani</b>, developer asal <b>Temanggung, Jawa Tengah, Indonesia</b>. Karya utama saya adalah <b>Rik Free Chat</b>, aplikasi chatting buatan Indonesia dengan Story, Mode Anonim, Pengguna Sekitar, Channel Publik, panggilan suara dan video, serta kunci chat PIN.</p>
 <p>Selain membangun aplikasi, saya menjalankan toko konter HP second di Temanggung. Pengalaman melayani pembeli setiap hari membuat saya membangun aplikasi yang sederhana, cepat, dan benar-benar dipakai orang.</p>
 <p>Fokus saya: aplikasi chat dan komunikasi, web app yang ringan di HP, aplikasi Android, dan alat bantu usaha untuk toko dan UMKM.</p>
 </div>
-</section>
-
-<section id="keahlian">
-<div class="kicker">Keahlian</div>
-<h2>Yang saya kerjakan</h2>
-<div class="grid">
-<div class="card skill"><div class="ic" style="background:linear-gradient(135deg,#7c3aed,#a855f7)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Aplikasi Chat</h3><p>Chat pribadi dan grup, Story, reaksi pesan, panggilan suara/video, mode anonim, dan notifikasi real-time.</p></div>
-<div class="card skill"><div class="ic" style="background:linear-gradient(135deg,#d946ef,#ec4899)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Web App</h3><p>Website dan aplikasi web cepat, rapi di layar HP, lengkap dengan SEO agar mudah ditemukan di Google.</p></div>
-<div class="card skill"><div class="ic" style="background:linear-gradient(135deg,#3b82f6,#06b6d4)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><h3>Android</h3><p>Aplikasi Android dengan navigasi modern, antrean pesan offline, dan tampilan yang halus tanpa lag.</p></div>
-<div class="card skill"><div class="ic" style="background:linear-gradient(135deg,#f59e0b,#f97316)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.7-5h14.6L21 9M3 9v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9M3 9h18M9 21v-6h6v6"/></svg></div><h3>Toko Konter</h3><p>Mengelola toko HP second: stok, harga pasaran, promosi grup, dan alat bantu jualan untuk usaha sendiri.</p></div>
+</div>
+<div class="stats">
+<div class="stat"><b>5+</b><span>produk live yang bisa langsung dicoba</span></div>
+<div class="stat"><b>1</b><span>aplikasi chatting buatan Temanggung</span></div>
+<div class="stat"><b>Web + Android</b><span>platform yang saya bangun</span></div>
+<div class="stat"><b>Temanggung</b><span>basis saya, Jawa Tengah, Indonesia</span></div>
+</div>
 </div>
 </section>
 
-<section id="proyek">
-<div class="kicker">Proyek Unggulan</div>
-<h2>Karya Thoriq Ichsani</h2>
-<div class="grid">
-<article class="card proj featured">
-<span class="tag">PROYEK UTAMA</span>
-<h3>Rik Free Chat</h3>
-<p>Aplikasi chatting buatan Thoriq Ichsani dari Temanggung: chat pribadi dan grup, Story foto/video, Mode Anonim, Pengguna Sekitar, Channel Publik, sharelock, panggilan suara dan video, stiker bergerak, dan kunci chat PIN. Tersedia sebagai aplikasi web dan Android.</p>
-<div class="links"><a href="https://chat-app-sigma-pearl.vercel.app/app">Buka Aplikasi</a><a class="alt" href="https://chat-app-sigma-pearl.vercel.app/">Website Resmi</a></div>
-</article>
-<article class="card proj">
-<span class="tag">CHAT ANONIM</span>
-<h3>Rik Anon</h3>
-<p>Ngobrol dan panggilan anonim tanpa nama. Ruang permanen hanya terbuka setelah kedua pihak saling menyetujui permintaan ID, jadi identitas tetap terjaga.</p>
-<div class="links"><a href="https://rik-anon-web.vercel.app/">Buka Rik Anon</a></div>
-</article>
-<article class="card proj">
-<span class="tag">APLIKASI BISNIS</span>
-<h3>Rik My Bisnis Pro</h3>
-<p>Aplikasi pengelolaan bisnis untuk toko: produk, pelanggan, transaksi, dan laporan, tersimpan aman di server dan bisa dibuka dari mana saja.</p>
-<div class="links"><a href="https://rik-my-bisnis-pro.vercel.app/">Buka Aplikasi</a></div>
-</article>
-<article class="card proj">
-<span class="tag">ALAT TOKO</span>
-<h3>Asisten Pribadi Konter</h3>
-<p>Asisten digital untuk toko konter HP: stok, daftar harga, kalkulator nego dan untung, serta pengingat penting untuk pemilik toko.</p>
-<div class="links"><a href="https://asisten-pribadi-konter.vercel.app/">Buka Aplikasi</a></div>
-</article>
-<article class="card proj">
-<span class="tag">ABSENSI QR</span>
-<h3>RikTech QR Attendance</h3>
-<p>Sistem absensi karyawan berbasis QR code yang ringan dan mudah dipakai usaha kecil, tanpa perangkat khusus.</p>
-<div class="links"><a href="https://riktech-qr-attendance.vercel.app/">Buka Aplikasi</a></div>
-</article>
+<div class="contact" id="kontak">
+<h2>mau kenalan dengan<br>Rik Free Chat?</h2>
+<p>Coba langsung aplikasi chatting buatan Thoriq Ichsani dari Temanggung, atau lihat website resminya untuk mengenal fitur-fiturnya.</p>
+<a class="btn btn-white" href="https://chat-app-sigma-pearl.vercel.app/app">buka Rik Free Chat</a>
 </div>
-</section>
 
 <footer>
 <b>Thoriq Ichsani</b> &middot; Developer dari Temanggung, Jawa Tengah, Indonesia<br>
