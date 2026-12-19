@@ -29,265 +29,119 @@
 ]}
 </script>
 <style>
-:root{--violet:#6d28ff;--violet2:#7c3aed;--ink:#211a4d;--muted:#6f6a8a;--soft:#f1edff;--line:#e9e4fb}
+:root{--violet:#6d28ff;--ink:#0b1220;--muted:#5b6b82;--soft:#f5f6f8;--lav:#e9e4ff;--line:#e8ebf0}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-nav{position:sticky;top:0;z-index:20;background:#fffffff2;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.navin{max-width:1180px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;gap:28px}
-.logo{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:900;font-size:20px;letter-spacing:-.02em;white-space:nowrap}
-.logo .mark{width:42px;height:42px;border-radius:13px;background:var(--violet);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 10px 24px #6d28ff40}
-.menu{display:flex;gap:6px;margin:0 auto}
-.menu a{color:var(--ink);font-size:15px;font-weight:600;padding:9px 15px;border-radius:999px}
-.menu a:hover,.menu a.on{background:var(--soft);color:var(--violet)}
-.btn{display:inline-block;padding:15px 30px;border-radius:14px;font-weight:800;font-size:16px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px)}
-.btn-violet{background:var(--violet);color:#fff;box-shadow:0 14px 30px #6d28ff45}
-.btn-white{background:#fff;color:var(--violet);border:1.5px solid var(--line);box-shadow:0 10px 26px #211a4d12}
-.navcta{padding:13px 28px;white-space:nowrap}
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:72px 0 84px}
-.rule{width:56px;height:5px;border-radius:99px;background:var(--violet);margin-bottom:26px}
-h1{margin:0;font-size:clamp(38px,5.4vw,64px);line-height:1.14;letter-spacing:-.025em;font-weight:900}
-h1 .name{white-space:nowrap}
-h1 .hl{color:var(--violet)}
-.hero p{color:var(--muted);font-size:17.5px;line-height:1.75;margin:24px 0 0;max-width:520px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
-.hero .proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
-.hero .proof span{background:var(--soft);color:var(--violet);font-size:13px;font-weight:800;padding:8px 15px;border-radius:999px}
-.portrait{display:grid;place-items:center}
-.ring{width:min(430px,86vw);aspect-ratio:1;border-radius:50%;border:30px solid var(--violet);outline:2px solid var(--line);outline-offset:16px;overflow:hidden;box-shadow:0 34px 80px #6d28ff38;background:var(--soft)}
-.ring img{width:100%;height:100%;object-fit:cover;object-position:center 16%;display:block}
-section{padding:70px 0 10px}
-.sec-head{max-width:640px;margin-bottom:38px}
-.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
-.sec-head.center .rule{margin-left:auto;margin-right:auto}
-h2{margin:0;font-size:clamp(32px,4.4vw,46px);letter-spacing:-.025em;font-weight:900}
+.wrap,.navin{width:100%;max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);border-bottom:1px solid rgba(11,18,32,.06)}
+.navin{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:800;font-size:18px;letter-spacing:-.02em;white-space:nowrap;min-width:0}
+.logo .mark{flex:none;width:42px;height:42px;border-radius:13px;background:var(--violet);color:#fff;display:grid;place-items:center;font-size:15px;font-weight:900}
+.menu{display:flex;gap:4px;margin:0 auto}
+.menu a{color:var(--muted);font-size:15px;font-weight:600;padding:9px 14px;border-radius:999px;transition:background .18s,color .18s}
+.menu a:hover,.menu a.on{background:var(--soft);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 30px;border-radius:999px;font-weight:700;font-size:16px;line-height:1.2;transition:transform .18s cubic-bezier(.34,1.56,.64,1),background .18s}
+.btn:active{transform:scale(.96)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-violet{background:var(--violet);color:#fff}
+.btn-white{background:#fff;color:var(--violet);border:1.5px solid var(--lav)}
+.navcta{margin-left:auto;flex:none;padding:12px 26px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding:76px 0 88px}
+.hello{color:var(--muted);font-size:21px;font-weight:600;margin:0 0 14px}
+h1{margin:0;font-size:clamp(52px,6vw,78px);line-height:1.04;letter-spacing:-.035em;font-weight:900}
+.rule{width:64px;height:7px;border-radius:99px;background:var(--violet);margin:22px 0 26px}
+.hero .sub{color:#334155;font-size:clamp(20px,2.4vw,27px);line-height:1.45;font-weight:600;margin:0;letter-spacing:-.015em}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.hero .skills-line{color:var(--muted);font-size:16.5px;font-weight:600;margin:34px 0 0;line-height:1.7}
+.portrait{min-width:0}
+.photo{border-radius:40px;overflow:hidden;background:linear-gradient(145deg,#ded4ff,#c9b8ff);aspect-ratio:4/3.4;box-shadow:0 24px 60px rgba(11,18,32,.14)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
+section{padding:72px 0 8px;scroll-margin-top:86px}
+.sec-head{max-width:660px;margin-bottom:38px}
+.sec-head .rule{width:48px;height:6px;margin:0 0 20px}
+h2{margin:0;font-size:clamp(34px,4.4vw,50px);letter-spacing:-.03em;font-weight:900;line-height:1.12}
 h2 .hl{color:var(--violet)}
-.sec-head p{color:var(--muted);font-size:16.5px;line-height:1.75;margin:16px 0 0}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.skill{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px 26px;text-align:center;box-shadow:0 18px 44px #211a4d0d;transition:transform .15s,box-shadow .15s}
-.skill:hover{transform:translateY(-5px);box-shadow:0 26px 54px #6d28ff22}
-.skill .ic{width:92px;height:92px;margin:0 auto 22px;border-radius:28px;background:var(--soft);display:grid;place-items:center}
-.skill h3{margin:0 0 10px;font-size:20px;letter-spacing:-.01em}
+.sec-head p{color:var(--muted);font-size:17px;line-height:1.75;margin:16px 0 0}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.skill{background:var(--soft);border-radius:30px;padding:30px 24px;transition:transform .25s cubic-bezier(.34,1.4,.64,1)}
+.skill:hover{transform:translateY(-4px)}
+.skill .ic{width:60px;height:60px;border-radius:19px;background:#fff;display:grid;place-items:center;margin-bottom:20px}
+.skill .ic svg{width:30px;height:30px;display:block}
+.skill h3{margin:0 0 9px;font-size:19px;letter-spacing:-.015em}
 .skill p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
-.proj{background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 18px 44px #211a4d0d;transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
-.proj:hover{transform:translateY(-5px);box-shadow:0 28px 58px #6d28ff24}
-.proj .visual{height:190px;background:linear-gradient(140deg,#ede9ff,#ddd2ff);display:grid;place-items:center;position:relative;overflow:hidden}
-.proj .visual:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#ffffff55;right:-90px;top:-120px}
-.proj .visual .big{width:104px;height:104px;border-radius:30px;background:var(--violet);display:grid;place-items:center;box-shadow:0 22px 44px #6d28ff55;position:relative;z-index:1}
-.proj.featured{grid-column:1/-1}
-.proj.featured .visual{height:220px;background:linear-gradient(130deg,var(--violet),#9333ea 60%,#c026d3)}
-.proj .body{padding:26px 28px 28px;display:flex;flex-direction:column;gap:11px;flex:1}
-.tag{align-self:flex-start;background:var(--soft);color:var(--violet);font-size:12px;font-weight:900;letter-spacing:.07em;padding:6px 13px;border-radius:999px;text-transform:uppercase}
-.proj h3{margin:0;font-size:24px;letter-spacing:-.015em}
-.proj p{color:var(--muted);font-size:15px;line-height:1.72;margin:0;flex:1}
-.proj .links{display:flex;gap:11px;flex-wrap:wrap;margin-top:6px}
-.proj .links .btn{padding:12px 24px;font-size:15px;border-radius:12px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.proj{background:#fff;border:1px solid var(--line);border-radius:32px;padding:28px;box-shadow:0 12px 36px rgba(11,18,32,.06);display:flex;flex-direction:column;transition:transform .25s cubic-bezier(.34,1.4,.64,1),box-shadow .25s}
+.proj:hover{transform:translateY(-4px);box-shadow:0 20px 48px rgba(11,18,32,.10)}
+.proj.featured{grid-column:1/-1;background:var(--soft);border:none}
+.proj .visual{display:flex}
+.proj .visual .big{width:62px;height:62px;border-radius:20px;background:var(--violet);display:grid;place-items:center;flex:none}
+.proj .visual .big svg{width:31px;height:31px;display:block}
+.proj .body{padding-top:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{align-self:flex-start;background:var(--lav);color:var(--violet);font-size:11.5px;font-weight:900;letter-spacing:.07em;padding:6px 12px;border-radius:999px;text-transform:uppercase}
+.proj h3{margin:0;font-size:25px;letter-spacing:-.02em}
+.proj p{color:var(--muted);font-size:15.5px;line-height:1.72;margin:0;flex:1}
+.proj .links{display:flex;gap:12px;flex-wrap:wrap;padding-top:12px;margin-top:auto}
+.proj .links .btn{padding:13px 26px;font-size:15px;min-height:48px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:52px;align-items:start}
+.about .rule{width:48px;height:6px;margin:0 0 20px}
 .about .txt p{color:var(--muted);font-size:16.5px;line-height:1.82;margin:0 0 18px}
 .about .txt b{color:var(--ink)}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.stat{background:var(--soft);border-radius:24px;padding:26px}
-.stat b{display:block;font-size:30px;color:var(--violet);letter-spacing:-.02em}
-.stat span{color:var(--muted);font-size:14px;font-weight:600;line-height:1.55;display:block;margin-top:5px}
-.contact{margin:80px 0 0;background:linear-gradient(130deg,var(--violet),#9333ea 60%,#c026d3);border-radius:34px;padding:56px 40px;text-align:center;color:#fff;box-shadow:0 30px 70px #6d28ff45}
-.contact h2{color:#fff}
-.contact p{color:#e9e2ff;font-size:16.5px;line-height:1.75;max-width:560px;margin:16px auto 30px}
-.contact .btn-white{color:var(--violet)}
-footer{padding:44px 0 50px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.85}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.stat{background:var(--soft);border-radius:28px;padding:26px;min-height:122px;display:flex;flex-direction:column;justify-content:center}
+.stat b{display:block;font-size:28px;letter-spacing:-.025em;overflow-wrap:break-word}
+.stat span{color:var(--muted);font-size:14px;font-weight:600;line-height:1.55;display:block;margin-top:6px}
+.contact{margin:84px 0 0;background:var(--ink);border-radius:40px;padding:60px 40px;text-align:center;color:#fff}
+.contact h2{color:#fff;max-width:640px;margin:0 auto}
+.contact p{color:#c3ccd9;font-size:16.5px;line-height:1.75;max-width:560px;margin:18px auto 32px}
+.contact .btn-white{border:none;color:var(--ink)}
+footer{padding:46px 0 52px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.85}
 footer b{color:var(--ink)}
-@media(max-width:900px){
-.menu{display:none}.navin{gap:14px}.logo{font-size:18px}
-.hero{grid-template-columns:1fr;padding:48px 0 60px;gap:46px;text-align:left}
-.portrait{order:2}.ring{border-width:20px;outline-offset:11px}
-.grid4{grid-template-columns:1fr 1fr}
-.grid{grid-template-columns:1fr}
-.about{grid-template-columns:1fr;gap:30px}
-section{padding:52px 0 6px}
-}
-@media(max-width:460px){
-.wrap{padding:0 17px}.navin{padding:13px 17px}
-.logo .mark{width:37px;height:37px;border-radius:11px;font-size:19px}
-.navcta{padding:11px 20px;font-size:15px}
-h1{font-size:37px}.hero p{font-size:16px}
-.hero .cta .btn{flex:1;text-align:center;padding:15px 12px}
-.grid4{grid-template-columns:1fr}
-.skill{padding:28px 22px}
-.stats{grid-template-columns:1fr 1fr;gap:13px}.stat{padding:20px}.stat b{font-size:24px}
-.contact{padding:42px 24px;border-radius:28px}
-.proj .body{padding:22px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.skill,.proj{transition:none}}
-
-/* --- rapikan total 19 Des: ikon, jarak, kartu seragam --- */
-.logo .mark{font-size:15px;letter-spacing:.02em}
-.hero{padding:64px 0 72px}
-.ring{width:min(400px,84vw);border-width:22px;outline-offset:13px}
-.hero .proof span{text-align:center}
-section{padding:64px 0 8px;scroll-margin-top:84px}
-.sec-head{margin-bottom:34px}
-.skill{padding:30px 24px;display:flex;flex-direction:column;align-items:center}
-.skill .ic{width:84px;height:84px;border-radius:26px;margin-bottom:20px;flex:none}
-.skill .ic svg{width:42px;height:42px;display:block}
-.skill h3{font-size:19px}
-.proj .visual{height:168px}
-.proj.featured .visual{height:196px}
-.proj .visual .big{width:92px;height:92px;border-radius:28px}
-.proj .visual .big svg{width:46px;height:46px;display:block}
-.proj .body{padding:24px 26px 26px;gap:10px}
-.proj .links{margin-top:auto;padding-top:8px}
-.proj .links .btn{text-align:center}
-.proj.featured .links{display:grid;grid-template-columns:1fr 1fr;max-width:440px}
-.stat{min-height:118px;display:flex;flex-direction:column;justify-content:center}
-.contact h2{max-width:640px;margin:0 auto}
-@media(max-width:900px){
-.hero{padding:44px 0 54px;gap:42px}
-.ring{width:min(330px,82vw);border-width:18px;outline-offset:10px}
-section{padding:50px 0 6px}
-.grid4{gap:16px}
-.skill{padding:24px 16px;border-radius:22px}
-.skill .ic{width:68px;height:68px;border-radius:21px;margin-bottom:16px}
-.skill .ic svg{width:34px;height:34px}
-.skill h3{font-size:16.5px;margin-bottom:8px}
-.skill p{font-size:13.5px;line-height:1.65}
-.proj .visual{height:148px}
-.proj.featured .visual{height:164px}
-.proj .visual .big{width:80px;height:80px;border-radius:24px}
-.proj .visual .big svg{width:40px;height:40px}
-}
-@media(max-width:460px){
-h1{font-size:35px;line-height:1.18}
-.hero .cta{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.hero .cta .btn{padding:15px 8px;font-size:15px}
-.hero .proof{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.hero .proof span{padding:9px 6px}
-.grid4{grid-template-columns:1fr 1fr}
-.proj .body{padding:20px 20px 22px}
-.proj h3{font-size:22px}
-.proj.featured .links{max-width:none}
-.stat{min-height:104px;padding:18px}
-.contact{margin-top:64px}
-}
-
-h1{font-size:clamp(36px,4.6vw,56px)}
-.proj.featured .links .btn{display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:13px 10px;font-size:14.5px}
-
-/* --- kartu proyek ringkas + navigasi HP rapi (keluhan lingkaran 19 Des 18:15) --- */
-.navin{justify-content:space-between}
-.logo{min-width:0;flex:0 1 auto}
-.logo .mark{flex:none}
-.navcta{margin-left:auto;flex:none}
-.grid{gap:22px}
-.proj{padding:24px 26px 26px}
-.proj .visual{height:auto;background:none;display:flex;justify-content:flex-start;overflow:visible}
-.proj.featured .visual{height:auto;background:none}
-.proj .visual:after{display:none}
-.proj .visual .big{width:64px;height:64px;border-radius:20px;box-shadow:0 14px 30px #6d28ff40;margin:0;flex:none}
-.proj .visual .big svg{width:32px;height:32px}
-.proj.featured .visual .big{background:linear-gradient(135deg,var(--violet),#9333ea 60%,#c026d3)}
-.proj .body{padding:18px 0 0;gap:10px}
-.proj .links{gap:12px;padding-top:10px}
-.proj .links .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px}
-.proj:not(.featured) .links .btn{min-width:172px}
-@media(max-width:900px){
-.navin{gap:16px}
-.proj{padding:22px 22px 24px}
-.proj .visual .big{width:60px;height:60px;border-radius:19px}
-.proj .visual .big svg{width:30px;height:30px}
-.proj .body{padding:16px 0 0}
-}
-@media(max-width:460px){
-.navin{padding:12px 16px;gap:14px}
-.logo{font-size:17px;gap:9px}
-.logo .mark{width:36px;height:36px;border-radius:11px;font-size:14px}
-.navcta{padding:10px 18px;font-size:14.5px;border-radius:12px}
-.grid{gap:18px}
-.proj{padding:20px 20px 22px;border-radius:24px}
-.proj .links{gap:10px}
-.proj.featured .links{grid-template-columns:1fr 1fr}
-.proj.featured .links .btn{padding:12px 6px;font-size:14px;min-height:48px}
-.proj:not(.featured) .links .btn{flex:1}
-}
-
-/* --- efek UI iOS 19 Des 18:17: kaca blur, sudut membulat, pill, animasi lembut --- */
-body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-nav{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(33,26,77,.08)}
-.logo .mark{border-radius:12px;box-shadow:0 8px 20px rgba(109,40,255,.35)}
-.btn{border-radius:999px;transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s ease,background .18s ease}
-.btn:active{transform:scale(.96)}
-.navcta{border-radius:999px}
-.menu a{border-radius:999px;transition:background .18s ease,color .18s ease,transform .18s ease}
-.menu a:active{transform:scale(.95)}
-.hero .proof span{border-radius:999px;background:rgba(241,237,255,.85)}
-.ring{box-shadow:0 30px 70px rgba(109,40,255,.28),0 8px 24px rgba(33,26,77,.12)}
-.skill,.proj{border-radius:32px;border:1px solid rgba(33,26,77,.06);box-shadow:0 10px 34px rgba(33,26,77,.08),0 2px 8px rgba(33,26,77,.05);transition:transform .25s cubic-bezier(.34,1.4,.64,1),box-shadow .25s ease}
-.skill:hover,.proj:hover{transform:translateY(-4px) scale(1.005);box-shadow:0 20px 48px rgba(109,40,255,.16),0 4px 14px rgba(33,26,77,.07)}
-.skill:active,.proj:active{transform:scale(.985)}
-.skill .ic,.proj .visual .big{border-radius:22px}
-.tag{border-radius:999px;background:rgba(241,237,255,.9)}
-.proj .links .btn{border-radius:999px}
-.stat{border-radius:28px;background:rgba(241,237,255,.75)}
-.contact{border-radius:36px;box-shadow:0 26px 60px rgba(109,40,255,.35)}
-@keyframes ios-rise{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
-.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:ios-rise .7s cubic-bezier(.22,1,.36,1) both}
-.hero .portrait{animation-delay:.12s}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:rise .7s cubic-bezier(.22,1,.36,1) both}
+.portrait{animation-delay:.12s}
 .skill:nth-child(2),.proj:nth-child(2){animation-delay:.06s}
 .skill:nth-child(3),.proj:nth-child(3){animation-delay:.12s}
 .skill:nth-child(4),.proj:nth-child(4){animation-delay:.18s}
-.proj:nth-child(5){animation-delay:.24s}
-@media(max-width:460px){
-.skill,.proj{border-radius:28px}
-.contact{border-radius:32px}
-.navcta{border-radius:999px}
-}
-@media(prefers-reduced-motion:reduce){
-.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:none}
-.btn,.skill,.proj,.menu a{transition:none}
-}
-
-/* --- padding aman anti-terpotong tepi (keluhan hero 19 Des 18:20) --- */
-html,body{max-width:100%;overflow-x:clip}
-body{position:relative}
-.wrap,.navin{width:100%;max-width:1180px}
-.hero,.hero>div,.portrait,section,.sec-head,.grid,.grid4,.about,.about>div,.stats,.contact,footer{min-width:0;max-width:100%}
-.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
-.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-h1,h2,h3,p{overflow-wrap:break-word}
-.hero .cta .btn,.hero .proof span,.proj .links .btn{min-width:0;white-space:normal}
-img{max-width:100%}
 @media(max-width:900px){
-.hero{grid-template-columns:minmax(0,1fr)}
-.grid{grid-template-columns:minmax(0,1fr)}
+.menu{display:none}
+.hero{grid-template-columns:minmax(0,1fr);gap:40px;padding:52px 0 64px}
 .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
-.about{grid-template-columns:minmax(0,1fr)}
+.grid{grid-template-columns:minmax(0,1fr)}
+.about{grid-template-columns:minmax(0,1fr);gap:34px}
+section{padding:56px 0 6px}
 }
 @media(max-width:460px){
-.wrap{padding-left:24px;padding-right:24px}
-.navin{padding-left:24px;padding-right:24px}
-.hero{padding-top:40px}
-h1{font-size:32px;line-height:1.22;letter-spacing:-.02em}
-h1 .name{white-space:normal}
-.hero p{font-size:15.5px;line-height:1.72}
-.hero .cta{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.hero .cta .btn{padding:14px 6px;font-size:14.5px;line-height:1.25}
-.hero .proof{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.hero .proof span{padding:9px 4px;font-size:12.5px;line-height:1.3}
-.ring{width:min(320px,calc(100vw - 84px))}
-h2{font-size:30px}
-.sec-head p,.about .txt p{font-size:15.5px}
-.skill{padding:22px 12px}
-.proj{padding:20px}
-.proj.featured .links{grid-template-columns:repeat(2,minmax(0,1fr))}
-.proj .links .btn{padding-left:6px;padding-right:6px}
-.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-.stat{padding:18px 16px}
-.stat b{font-size:22px;overflow-wrap:break-word}
-.contact{padding:40px 22px}
+.wrap,.navin{padding-left:24px;padding-right:24px}
+.navin{padding-top:12px;padding-bottom:12px;gap:14px}
+.logo{font-size:17px;gap:10px}
+.logo .mark{width:38px;height:38px;border-radius:12px;font-size:14px}
+.navcta{padding:11px 22px;font-size:15px}
+.hero{padding:44px 0 56px;gap:34px}
+.hello{font-size:19px}
+h1{font-size:54px}
+.hero .sub{font-size:21px}
+.photo{border-radius:34px;aspect-ratio:4/3.1}
+.hero .cta{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:12px;margin-top:30px}
+.hero .cta .btn{padding:16px 8px;font-size:15.5px;white-space:nowrap}
+.hero .skills-line{font-size:15.5px;margin-top:28px}
+h2{font-size:34px}
+.sec-head p{font-size:16px}
+.skill{padding:24px 18px;border-radius:26px}
+.skill .ic{width:52px;height:52px;border-radius:17px;margin-bottom:16px}
+.skill .ic svg{width:26px;height:26px}
+.skill h3{font-size:16.5px}
+.skill p{font-size:13.5px}
+.proj{padding:24px 22px;border-radius:28px}
+.proj h3{font-size:23px}
+.proj .links .btn{flex:1;padding:13px 8px;white-space:nowrap}
+.stat{padding:20px 18px;min-height:108px}
+.stat b{font-size:20px;white-space:nowrap}
+.contact{padding:44px 24px;border-radius:34px;margin-top:68px}
 }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:none}.btn,.skill,.proj{transition:none}}
+.hero-inline{display:none}
+@media(max-width:900px){.hero-inline{display:block}.hero-side{display:none}}
 </style>
 </head>
 <body>
@@ -302,16 +156,18 @@ h2{font-size:30px}
 <div class="wrap">
 <header class="hero" id="beranda">
 <div>
+<p class="hello">Halo, saya</p>
+<h1>Thoriq<br>Ichsani.</h1>
 <div class="rule"></div>
-<h1>Saya <span class="name">Thoriq Ichsani</span>,<br><span class="hl">Developer</span> dari Temanggung</h1>
-<p>Pembuat aplikasi chatting <b>Rik Free Chat</b> dan berbagai aplikasi web serta Android. Membangun produk digital dari Temanggung, Jawa Tengah, untuk pengguna di seluruh Indonesia.</p>
+<p class="sub">Developer dari Temanggung.<br>Pembuat Rik Free Chat.</p>
+<div class="portrait hero-inline" style="margin-top:36px"><div class="photo"><img src="assets/thoriq-ichsani.jpg" alt="Foto Thoriq Ichsani, developer dari Temanggung"></div></div>
 <div class="cta">
-<a class="btn btn-violet" href="#portofolio">Lihat Portofolio</a>
-<a class="btn btn-white" href="#tentang">Tentang Saya</a>
+<a class="btn btn-dark" href="#portofolio">Lihat Portofolio</a>
+<a class="btn btn-white" href="#tentang">Tentang</a>
 </div>
-<div class="proof"><span>Aplikasi Chat</span><span>Web App</span><span>Android</span><span>Toko Konter</span></div>
+<p class="skills-line">Aplikasi Chat &middot; Web App &middot; Android &middot; Toko Konter</p>
 </div>
-<div class="portrait"><div class="ring"><img src="assets/thoriq-ichsani.jpg" alt="Foto Thoriq Ichsani, developer dari Temanggung"></div></div>
+<div class="portrait hero-side"><div class="photo"><img src="assets/thoriq-ichsani.jpg" alt="Foto Thoriq Ichsani, developer dari Temanggung"></div></div>
 </header>
 
 <section id="keahlian">
