@@ -173,6 +173,43 @@ h1{font-size:35px;line-height:1.18}
 
 h1{font-size:clamp(36px,4.6vw,56px)}
 .proj.featured .links .btn{display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:13px 10px;font-size:14.5px}
+
+/* --- kartu proyek ringkas + navigasi HP rapi (keluhan lingkaran 19 Des 18:15) --- */
+.navin{justify-content:space-between}
+.logo{min-width:0;flex:0 1 auto}
+.logo .mark{flex:none}
+.navcta{margin-left:auto;flex:none}
+.grid{gap:22px}
+.proj{padding:24px 26px 26px}
+.proj .visual{height:auto;background:none;display:flex;justify-content:flex-start;overflow:visible}
+.proj.featured .visual{height:auto;background:none}
+.proj .visual:after{display:none}
+.proj .visual .big{width:64px;height:64px;border-radius:20px;box-shadow:0 14px 30px #6d28ff40;margin:0;flex:none}
+.proj .visual .big svg{width:32px;height:32px}
+.proj.featured .visual .big{background:linear-gradient(135deg,var(--violet),#9333ea 60%,#c026d3)}
+.proj .body{padding:18px 0 0;gap:10px}
+.proj .links{gap:12px;padding-top:10px}
+.proj .links .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px}
+.proj:not(.featured) .links .btn{min-width:172px}
+@media(max-width:900px){
+.navin{gap:16px}
+.proj{padding:22px 22px 24px}
+.proj .visual .big{width:60px;height:60px;border-radius:19px}
+.proj .visual .big svg{width:30px;height:30px}
+.proj .body{padding:16px 0 0}
+}
+@media(max-width:460px){
+.navin{padding:12px 16px;gap:14px}
+.logo{font-size:17px;gap:9px}
+.logo .mark{width:36px;height:36px;border-radius:11px;font-size:14px}
+.navcta{padding:10px 18px;font-size:14.5px;border-radius:12px}
+.grid{gap:18px}
+.proj{padding:20px 20px 22px;border-radius:24px}
+.proj .links{gap:10px}
+.proj.featured .links{grid-template-columns:1fr 1fr}
+.proj.featured .links .btn{padding:12px 6px;font-size:14px;min-height:48px}
+.proj:not(.featured) .links .btn{flex:1}
+}
 </style>
 </head>
 <body>
