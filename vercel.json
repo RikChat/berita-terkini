@@ -3,6 +3,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "berita-terkini-rik.vercel.app"
+        }
+      ],
+      "destination": "https://portofolio-thoriq-ichsani.vercel.app/:path*",
+      "permanent": true
+    },
+    {
       "source": "/pria-asal-temanggung-ciptakan-aplikasi-chatting-rik-free-chat",
       "destination": "/",
       "permanent": true
