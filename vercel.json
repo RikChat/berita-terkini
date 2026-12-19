@@ -1,4 +1,26 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/pria-asal-temanggung-ciptakan-aplikasi-chatting-rik-free-chat",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/thoriq-ichsani-developer-muda-temanggung-rik-free-chat",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fitur-rik-free-chat-mode-anonim-pengguna-sekitar-story-video",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/rik-free-chat-stiker-bergerak-antrean-offline-story-video-50mb",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }
