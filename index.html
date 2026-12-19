@@ -210,6 +210,42 @@ h1{font-size:clamp(36px,4.6vw,56px)}
 .proj.featured .links .btn{padding:12px 6px;font-size:14px;min-height:48px}
 .proj:not(.featured) .links .btn{flex:1}
 }
+
+/* --- efek UI iOS 19 Des 18:17: kaca blur, sudut membulat, pill, animasi lembut --- */
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+nav{background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid rgba(33,26,77,.08)}
+.logo .mark{border-radius:12px;box-shadow:0 8px 20px rgba(109,40,255,.35)}
+.btn{border-radius:999px;transition:transform .18s cubic-bezier(.34,1.56,.64,1),box-shadow .18s ease,background .18s ease}
+.btn:active{transform:scale(.96)}
+.navcta{border-radius:999px}
+.menu a{border-radius:999px;transition:background .18s ease,color .18s ease,transform .18s ease}
+.menu a:active{transform:scale(.95)}
+.hero .proof span{border-radius:999px;background:rgba(241,237,255,.85)}
+.ring{box-shadow:0 30px 70px rgba(109,40,255,.28),0 8px 24px rgba(33,26,77,.12)}
+.skill,.proj{border-radius:32px;border:1px solid rgba(33,26,77,.06);box-shadow:0 10px 34px rgba(33,26,77,.08),0 2px 8px rgba(33,26,77,.05);transition:transform .25s cubic-bezier(.34,1.4,.64,1),box-shadow .25s ease}
+.skill:hover,.proj:hover{transform:translateY(-4px) scale(1.005);box-shadow:0 20px 48px rgba(109,40,255,.16),0 4px 14px rgba(33,26,77,.07)}
+.skill:active,.proj:active{transform:scale(.985)}
+.skill .ic,.proj .visual .big{border-radius:22px}
+.tag{border-radius:999px;background:rgba(241,237,255,.9)}
+.proj .links .btn{border-radius:999px}
+.stat{border-radius:28px;background:rgba(241,237,255,.75)}
+.contact{border-radius:36px;box-shadow:0 26px 60px rgba(109,40,255,.35)}
+@keyframes ios-rise{from{opacity:0;transform:translateY(22px) scale(.985)}to{opacity:1;transform:none}}
+.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:ios-rise .7s cubic-bezier(.22,1,.36,1) both}
+.hero .portrait{animation-delay:.12s}
+.skill:nth-child(2),.proj:nth-child(2){animation-delay:.06s}
+.skill:nth-child(3),.proj:nth-child(3){animation-delay:.12s}
+.skill:nth-child(4),.proj:nth-child(4){animation-delay:.18s}
+.proj:nth-child(5){animation-delay:.24s}
+@media(max-width:460px){
+.skill,.proj{border-radius:28px}
+.contact{border-radius:32px}
+.navcta{border-radius:999px}
+}
+@media(prefers-reduced-motion:reduce){
+.hero>div,.portrait,.sec-head,.skill,.proj,.about>div,.contact{animation:none}
+.btn,.skill,.proj,.menu a{transition:none}
+}
 </style>
 </head>
 <body>
