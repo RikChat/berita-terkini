@@ -11,13 +11,13 @@
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#f2f2f7">
 <link rel="canonical" href="https://portofolio-thoriq-ichsani.vercel.app/">
-<link rel="icon" href="/favicon.ico?v=5" sizes="any">
-<link rel="shortcut icon" href="/favicon.ico?v=5">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
-<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=5">
-<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=5">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=5">
-<link rel="manifest" href="/site.webmanifest?v=5">
+<link rel="icon" href="/favicon.ico?v=6" sizes="any">
+<link rel="shortcut icon" href="/favicon.ico?v=6">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=6">
+<link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=6">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=6">
+<link rel="manifest" href="/site.webmanifest?v=6">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Portofolio Thoriq Ichsani">
 <meta property="og:title" content="Thoriq Ichsani — Developer dari Temanggung, Pembuat Rik Free Chat">
@@ -148,23 +148,35 @@ footer{text-align:center;color:var(--sub);font-size:13px;margin:34px 0 0}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
 table.sr-only{table-layout:fixed;max-width:1px}
 @media (max-width:420px){.skill-hero{padding:19px}.skill-hero h3{font-size:23px}.skill-sum{gap:7px}.skill-sum b{font-size:16px}.skill-sum span{font-size:10.5px}.cc{padding:16px}}
-.album{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;border-radius:20px;overflow:hidden}
-.album button{border:0;padding:0;margin:0;background:var(--seg);cursor:pointer;aspect-ratio:1;overflow:hidden;display:block}
-.album img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s ease}
-.album button:hover img,.album button:focus-visible img{transform:scale(1.05)}
-.album button:focus-visible{outline:3px solid var(--blue);outline-offset:-3px}
-.album-cap{color:var(--sub);font-size:13px;text-align:center;margin:10px 0 0}
-.lb{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.94);display:none;flex-direction:column;align-items:center;justify-content:center;padding:calc(14px + env(safe-area-inset-top,0px)) 14px calc(18px + env(safe-area-inset-bottom,0px))}
-.lb.open{display:flex}
-.lb img{max-width:min(100%,720px);max-height:calc(100dvh - 130px);object-fit:contain;border-radius:14px;touch-action:pan-y;user-select:none;-webkit-user-drag:none}
-.lb-cap{color:#fff;font-size:15px;font-weight:600;margin-top:14px;text-align:center}
-.lb-count{color:rgba(255,255,255,.65);font-size:13px;margin-top:3px}
-.lb button{position:absolute;border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.16);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:22px}
-.lb .lb-x{top:calc(14px + env(safe-area-inset-top,0px));right:14px}
-.lb .lb-prev{left:12px;top:50%;transform:translateY(-50%)}
-.lb .lb-next{right:12px;top:50%;transform:translateY(-50%)}
-@media (max-width:420px){.lb .lb-prev{left:8px}.lb .lb-next{right:8px}}
-@media (prefers-reduced-motion:reduce){.ring-fill,.ring-card,.album img{transition:none}html{scroll-behavior:auto}}
+.bio-intro{font-size:16px;line-height:1.55;color:var(--text);margin:0}
+.bio-group{margin-top:12px}
+.bio-row{display:flex;align-items:center;gap:14px;padding:12px 16px;position:relative}
+.bio-row+.bio-row::before{content:"";position:absolute;top:0;left:62px;right:0;border-top:.5px solid var(--line)}
+.bio-row .tx{flex:1;min-width:0}
+.bio-row b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.bio-row small{display:block;color:var(--sub);font-size:13.5px;line-height:1.35;margin-top:1px}
+.carousel{position:relative;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);touch-action:pan-y}
+.car-track{display:flex;transition:transform .55s cubic-bezier(.25,.8,.25,1)}
+.car-slide{flex:0 0 100%;margin:0;position:relative;cursor:zoom-in}
+.car-slide img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;user-select:none;-webkit-user-drag:none}
+.car-cap{position:absolute;left:0;right:0;bottom:0;padding:38px 16px 34px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.62));pointer-events:none}
+.car-count{position:absolute;top:12px;right:12px;z-index:3;background:rgba(0,0,0,.45);color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 11px;backdrop-filter:blur(8px)}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.82);color:#1c1c1e;font-size:22px;line-height:1;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(10px);box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.car-btn.prev{left:10px}.car-btn.next{right:10px}
+.car-dots{position:absolute;left:0;right:0;bottom:12px;z-index:3;display:flex;justify-content:center;gap:7px}
+.car-dots button{width:8px;height:8px;border:0;border-radius:999px;padding:0;background:rgba(255,255,255,.55);cursor:pointer;transition:width .3s,background .3s}
+.car-dots button.on{width:22px;background:#fff}
+.album-note{font-size:13px;color:var(--sub);text-align:center;margin:12px 8px 0}
+@media (prefers-reduced-motion:reduce){.car-track{transition:none}}
+.lightbox{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center;touch-action:pan-y}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:100dvh;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.lb-btn{position:absolute;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.16);color:#fff;font-size:24px;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(10px)}
+.lb-close{top:calc(14px + env(safe-area-inset-top,0px));right:14px;font-size:20px}
+.lb-prev{left:12px;top:50%;transform:translateY(-50%)}
+.lb-next{right:12px;top:50%;transform:translateY(-50%)}
+.lb-count{position:absolute;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));color:#fff;font-size:13px;font-weight:700;background:rgba(255,255,255,.16);border-radius:999px;padding:5px 13px;backdrop-filter:blur(10px)}
+@media (prefers-reduced-motion:reduce){.ring-fill,.ring-card{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -302,20 +314,21 @@ table.sr-only{table-layout:fixed;max-width:1px}
 <section id="tentang">
   <h2>Tentang</h2>
   <div class="group"><div class="row"><div>
-    <small style="font-size:16px;color:var(--text);line-height:1.5">Saya Thoriq Ichsani, full stack developer asal Temanggung, Jawa Tengah. Karya utama saya adalah Rik Free Chat, aplikasi chatting buatan Indonesia. Selain membangun aplikasi, saya menjalankan toko konter HP second di Temanggung, jadi saya membuat aplikasi yang sederhana, cepat, dan benar-benar dipakai orang.</small>
+    <p class="bio-intro">Saya Thoriq Ichsani, full stack developer asal Temanggung, Jawa Tengah. Karya utama saya adalah Rik Free Chat, aplikasi chatting buatan Indonesia. Selain membangun aplikasi, saya menjalankan toko konter HP second di Temanggung, jadi saya membuat aplikasi yang sederhana, cepat, dan benar-benar dipakai orang.</p>
   </div></div></div>
+    <div class="group bio-group" aria-label="Data diri Thoriq Ichsani"><div class="bio-row"><div class="sq" style="background:#007aff"><svg class="i"><use href="#user"/></svg></div><div class="tx"><small>Nama</small><b>Thoriq Ichsani</b></div></div><div class="bio-row"><div class="sq" style="background:#ff3b30"><svg class="i"><use href="#pin"/></svg></div><div class="tx"><small>Domisili</small><b>Temanggung, Jawa Tengah, Indonesia</b></div></div><div class="bio-row"><div class="sq" style="background:#5856d6"><svg class="i"><use href="#code"/></svg></div><div class="tx"><small>Profesi</small><b>Full Stack &amp; Mobile Developer</b></div></div><div class="bio-row"><div class="sq" style="background:#34c759"><svg class="i"><use href="#chat"/></svg></div><div class="tx"><small>Karya utama</small><b>Rik Free Chat</b></div></div><div class="bio-row"><div class="sq" style="background:#ff9500"><svg class="i"><use href="#store"/></svg></div><div class="tx"><small>Usaha</small><b>Toko konter HP second di Temanggung</b></div></div><div class="bio-row"><div class="sq" style="background:#bf5af2"><svg class="i"><use href="#bolt"/></svg></div><div class="tx"><small>Fokus</small><b>Aplikasi web &amp; Android yang sederhana, cepat, dan benar-benar dipakai orang</b></div></div></div>
 </section>
 
 <section id="album">
   <h2>Album Foto</h2>
-  <div class="album" id="album-grid">
-    <button type="button" data-i="0" aria-label="Lihat foto Thoriq Ichsani memakai batik ungu"><img src="assets/album/thoriq-1.jpg" alt="Thoriq Ichsani memakai batik ungu" loading="lazy" width="900" height="1200"></button>
-    <button type="button" data-i="1" aria-label="Lihat foto Thoriq Ichsani memakai kaos hitam dan topi"><img src="assets/album/thoriq-2.jpg" alt="Thoriq Ichsani memakai kaos hitam dan topi" loading="lazy" width="900" height="1200"></button>
-    <button type="button" data-i="2" aria-label="Lihat foto Thoriq Ichsani berpose dengan tangan"><img src="assets/album/thoriq-3.jpg" alt="Thoriq Ichsani berpose dengan tangan" loading="lazy" width="900" height="1200"></button>
-    <button type="button" data-i="3" aria-label="Lihat foto Thoriq Ichsani di depan pagar pada malam hari"><img src="assets/album/thoriq-4.jpg" alt="Thoriq Ichsani di depan pagar pada malam hari" loading="lazy" width="900" height="1200"></button>
-    <button type="button" data-i="4" aria-label="Lihat foto Thoriq Ichsani bersandar di pagar pada malam hari"><img src="assets/album/thoriq-5.jpg" alt="Thoriq Ichsani bersandar di pagar pada malam hari" loading="lazy" width="900" height="1200"></button>
+  <div class="carousel" id="carousel" aria-roledescription="carousel" aria-label="Album foto Thoriq Ichsani">
+    <div class="car-track" id="carTrack"><figure class="car-slide" data-i="0"><img src="assets/album/thoriq-1.jpg" alt="Thoriq Ichsani memakai batik ungu" loading="eager"><figcaption class="car-cap">Thoriq Ichsani memakai batik ungu</figcaption></figure><figure class="car-slide" data-i="1"><img src="assets/album/thoriq-2.jpg" alt="Thoriq Ichsani memakai kaos hitam dan topi" loading="lazy"><figcaption class="car-cap">Thoriq Ichsani memakai kaos hitam dan topi</figcaption></figure><figure class="car-slide" data-i="2"><img src="assets/album/thoriq-4.jpg" alt="Thoriq Ichsani di depan pagar pada malam hari" loading="lazy"><figcaption class="car-cap">Thoriq Ichsani di depan pagar pada malam hari</figcaption></figure><figure class="car-slide" data-i="3"><img src="assets/album/thoriq-5.jpg" alt="Thoriq Ichsani bersandar di pagar pada malam hari" loading="lazy"><figcaption class="car-cap">Thoriq Ichsani bersandar di pagar pada malam hari</figcaption></figure></div>
+    <span class="car-count" id="carCount">1 / 4</span>
+    <button type="button" class="car-btn prev" id="carPrev" aria-label="Foto sebelumnya">&#8249;</button>
+    <button type="button" class="car-btn next" id="carNext" aria-label="Foto berikutnya">&#8250;</button>
+    <div class="car-dots" id="carDots"></div>
   </div>
-  <p class="album-cap">Ketuk foto untuk melihat lebih besar, geser untuk foto berikutnya.</p>
+  <p class="album-note">Geser untuk melihat foto lain, ketuk foto untuk membuka layar penuh.</p>
 </section>
 
 <section id="kontak">
@@ -329,13 +342,12 @@ table.sr-only{table-layout:fixed;max-width:1px}
 </section>
 </main>
 
-<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Penampil foto Thoriq Ichsani" hidden>
-  <button type="button" class="lb-x" id="lb-close" aria-label="Tutup penampil foto">✕</button>
-  <button type="button" class="lb-prev" id="lb-prev" aria-label="Foto sebelumnya">‹</button>
-  <img id="lb-img" src="assets/album/thoriq-1.jpg" alt="">
-  <div class="lb-cap" id="lb-cap"></div>
-  <div class="lb-count" id="lb-count"></div>
-  <button type="button" class="lb-next" id="lb-next" aria-label="Foto berikutnya">›</button>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto layar penuh">
+  <img id="lbImg" alt="">
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Tutup">&#10005;</button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Foto sebelumnya">&#8249;</button>
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Foto berikutnya">&#8250;</button>
+  <span class="lb-count" id="lbCount">1 / 4</span>
 </div>
 
 <nav class="tabs glass" id="tabs">
@@ -476,51 +488,44 @@ setTimeout(maybeRun,350);
 </script>
 <script>
 (function(){
-var F=[
- ["assets/album/thoriq-1.jpg","Thoriq Ichsani memakai batik ungu"],
- ["assets/album/thoriq-2.jpg","Thoriq Ichsani memakai kaos hitam dan topi"],
- ["assets/album/thoriq-3.jpg","Thoriq Ichsani berpose dengan tangan"],
- ["assets/album/thoriq-4.jpg","Thoriq Ichsani di depan pagar pada malam hari"],
- ["assets/album/thoriq-5.jpg","Thoriq Ichsani bersandar di pagar pada malam hari"]
-];
-var lb=document.getElementById("lightbox"),img=document.getElementById("lb-img"),
-cap=document.getElementById("lb-cap"),cnt=document.getElementById("lb-count"),cur=0,lastFocus=null;
-function show(i){
-  cur=(i+F.length)%F.length;
-  img.src=F[cur][0];img.alt=F[cur][1];cap.textContent=F[cur][1];
-  cnt.textContent=(cur+1)+" / "+F.length;
+var track=document.getElementById('carTrack'),slides=track.children,n=slides.length,idx=0,timer=null;
+var dotsBox=document.getElementById('carDots'),count=document.getElementById('carCount');
+var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+for(var i=0;i<n;i++){(function(k){var d=document.createElement('button');d.setAttribute('aria-label','Ke foto '+(k+1));d.addEventListener('click',function(){go(k);restart()});dotsBox.appendChild(d)})(i)}
+function go(k){idx=(k+n)%n;track.style.transform='translateX('+(-idx*100)+'%)';count.textContent=(idx+1)+' / '+n;
+  for(var j=0;j<n;j++)dotsBox.children[j].classList.toggle('on',j===idx)}
+function stop(){if(timer){clearInterval(timer);timer=null}}
+function start(){if(reduced||timer)return;timer=setInterval(function(){go(idx+1)},3500)}
+function restart(){stop();start()}
+document.getElementById('carPrev').addEventListener('click',function(){go(idx-1);restart()});
+document.getElementById('carNext').addEventListener('click',function(){go(idx+1);restart()});
+var car=document.getElementById('carousel');
+car.addEventListener('mouseenter',stop);car.addEventListener('mouseleave',start);
+car.addEventListener('focusin',stop);car.addEventListener('focusout',start);
+var lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg'),lbCount=document.getElementById('lbCount');
+function showLb(){var img=slides[idx].querySelector('img');lbImg.src=img.src;lbImg.alt=img.alt;lbCount.textContent=(idx+1)+' / '+n}
+function openLb(){showLb();lb.classList.add('open');stop();document.body.style.overflow='hidden';
+  if(lb.requestFullscreen){var p=lb.requestFullscreen();if(p&&p.catch)p.catch(function(){})}}
+function closeLb(){lb.classList.remove('open');document.body.style.overflow='';
+  if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();start()}
+document.getElementById('lbClose').addEventListener('click',closeLb);
+document.getElementById('lbPrev').addEventListener('click',function(){go(idx-1);showLb()});
+document.getElementById('lbNext').addEventListener('click',function(){go(idx+1);showLb()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();else if(e.key==='ArrowLeft'){go(idx-1);showLb()}else if(e.key==='ArrowRight'){go(idx+1);showLb()}});
+function swipe(el,onTap){
+  var sx=0,sy=0,down=false;
+  el.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY;down=true;stop()});
+  el.addEventListener('pointerup',function(e){if(!down)return;down=false;
+    var dx=e.clientX-sx,dy=e.clientY-sy;
+    if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)){go(idx+(dx<0?1:-1));if(lb.classList.contains('open'))showLb();restart()}
+    else if(Math.abs(dx)<10&&Math.abs(dy)<10&&onTap)onTap(e);
+    else restart()});
+  el.addEventListener('pointercancel',function(){down=false;restart()});
 }
-function open(i){
-  lastFocus=document.activeElement;show(i);
-  lb.hidden=false;lb.classList.add("open");
-  document.body.style.overflow="hidden";
-  document.getElementById("lb-close").focus();
-}
-function close(){
-  lb.classList.remove("open");lb.hidden=true;
-  document.body.style.overflow="";
-  if(lastFocus)lastFocus.focus();
-}
-document.getElementById("album-grid").addEventListener("click",function(e){
-  var b=e.target.closest("button[data-i]");if(b)open(+b.dataset.i);
-});
-document.getElementById("lb-close").addEventListener("click",close);
-document.getElementById("lb-prev").addEventListener("click",function(){show(cur-1)});
-document.getElementById("lb-next").addEventListener("click",function(){show(cur+1)});
-lb.addEventListener("click",function(e){if(e.target===lb)close()});
-document.addEventListener("keydown",function(e){
-  if(lb.hidden)return;
-  if(e.key==="Escape")close();
-  else if(e.key==="ArrowLeft")show(cur-1);
-  else if(e.key==="ArrowRight")show(cur+1);
-});
-var tx=null;
-lb.addEventListener("touchstart",function(e){tx=e.changedTouches[0].clientX},{passive:true});
-lb.addEventListener("touchend",function(e){
-  if(tx===null)return;
-  var dx=e.changedTouches[0].clientX-tx;tx=null;
-  if(Math.abs(dx)>45)show(cur+(dx<0?1:-1));
-},{passive:true});
+swipe(car,function(e){if(e.target.closest('.car-btn')||e.target.closest('.car-dots'))return;openLb()});
+swipe(lb,function(e){if(e.target===lb)closeLb()});
+go(0);start();
 })();
 </script>
 </body>
